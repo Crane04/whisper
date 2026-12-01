@@ -2,6 +2,12 @@
 
 Record a class on your phone and get study notes. Unclear parts stay clearly marked, so guesses never pass as facts.
 
+<p align="center">
+  <img src="docs/screenshots/record.png" width="250" alt="Recording a lecture" />
+  <img src="docs/screenshots/notes.png" width="250" alt="Generated lecture notes" />
+  <img src="docs/screenshots/transcript.png" width="250" alt="Timestamped transcript with unclear segments counted" />
+</p>
+
 ## Run it
 
 1. `npm install`
