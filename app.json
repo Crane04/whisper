@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "Whisper",
+    "slug": "whisper",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "primaryColor": "#625BF6",
+    "scheme": "whisper",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "appleTeamId": "KUFS7DTNH9",
+      "icon": "./assets/images/icon.png",
+      "bundleIdentifier": "com.crane04.whisper"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#EFEEFF",
+        "foregroundImage": "./assets/images/android-icon-foreground.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.crane04.whisper"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Whisper records your classes so it can turn them into notes.",
+          "enableBackgroundRecording": true,
+          "enableBackgroundPlayback": true
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFFFFF",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 76
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false,
+      "reactCompiler": true
+    },
+    "platforms": ["ios", "android"]
+  }
+}
